@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bhajan-app-v7';
+const CACHE_NAME = 'bhajan-app-v8';
 const APP_FILES = ['./', './index.html', './hindi.html', './app.js', './songs.js', './manifest-en.webmanifest', './manifest-hi.webmanifest', './icon.svg', './Gemini_Generated_Image_9q3vhh9q3vhh9q3v.png', './images/hanuman.svg', './images/durga.svg', './images/shiva.svg', './images/ganesha.svg', './images/lakshmi.svg', './images/saraswati.svg', './images/vishnu.svg', './images/ramdev-ji.svg'];
 self.addEventListener('install', event => { event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES.map(path => new URL(path, self.registration.scope).href))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', event => { event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('bhajan-app-') && key !== CACHE_NAME).map(key => caches.delete(key)))).then(() => self.clients.claim())); });

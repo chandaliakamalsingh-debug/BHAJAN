@@ -1,5 +1,5 @@
-const CACHE_NAME = 'bhajan-app-v1';
-const APP_FILES = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
+const CACHE_NAME = 'bhajan-app-v2';
+const APP_FILES = ['./', './index.html', './manifest.webmanifest', './icon.svg', './images/hanuman.svg', './images/durga.svg', './images/shiva.svg', './images/ganesha.svg', './images/lakshmi.svg', './images/saraswati.svg', './images/vishnu.svg', './images/ramdev-ji.svg'];
 
 self.addEventListener('install', event => {
   event.waitUntil(

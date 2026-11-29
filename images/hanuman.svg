@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Hanuman devotional illustration</title><desc id="desc">A symbolic illustration of Hanuman holding a golden mace beneath a radiant halo.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fff0c8"/><stop offset="1" stop-color="#f5b77b"/></linearGradient><radialGradient id="halo"><stop stop-color="#fff9d8"/><stop offset="1" stop-color="#e98a2d"/></radialGradient></defs>
+  <rect width="640" height="400" rx="28" fill="url(#bg)"/><circle cx="320" cy="175" r="130" fill="url(#halo)" opacity=".8"/>
+  <path d="M208 342c12-72 49-107 112-107s100 35 112 107" fill="#b73f26"/><path d="M253 179c0-57 29-93 67-93s67 36 67 93v61H253z" fill="#efb990" stroke="#7c2d12" stroke-width="8"/>
+  <path d="M278 157q42-37 84 0M292 180h8m40 0h8M300 202q20 16 40 0" fill="none" stroke="#542a1b" stroke-width="8" stroke-linecap="round"/><path d="M288 138h64" stroke="#b73f26" stroke-width="13" stroke-linecap="round"/><path d="M320 99v34" stroke="#d99a32" stroke-width="9"/>
+  <path d="M220 303 147 214" stroke="#7c2d12" stroke-width="15" stroke-linecap="round"/><circle cx="139" cy="205" r="25" fill="#d99a32" stroke="#7c2d12" stroke-width="8"/><path d="M139 180v-22m-12 30h24" stroke="#7c2d12" stroke-width="8" stroke-linecap="round"/><path d="M410 256q73-33 86 23-26 20-65 3" fill="none" stroke="#b73f26" stroke-width="13" stroke-linecap="round"/><text x="320" y="378" text-anchor="middle" font-family="serif" font-size="25" fill="#7c2d12">श्री हनुमते नमः</text>
+</svg>

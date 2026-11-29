@@ -1,0 +1,20 @@
+{
+  "id": "bhajan-app",
+  "name": "Bhajan — Devotional songs",
+  "short_name": "Bhajan",
+  "description": "A simple home for bhajans dedicated to Gods and Goddesses.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff9ee",
+  "theme_color": "#7c2d12",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "./hindi.html?app=hindi",
+  "name": "भजन — हिंदी",
+  "short_name": "भजन हिंदी",
+  "description": "देवी-देवताओं के भजन और आरती।",
+  "lang": "hi",
+  "start_url": "./hindi.html?app=hindi",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff9ee",
+  "theme_color": "#7c2d12",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "./index.html?app=english",
+  "name": "Bhajan — English",
+  "short_name": "Bhajan EN",
+  "description": "Devotional songs for Gods and Goddesses.",
+  "lang": "en",
+  "start_url": "./index.html?app=english",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff9ee",
+  "theme_color": "#7c2d12",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

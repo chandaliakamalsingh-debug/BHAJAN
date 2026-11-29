@@ -1,57 +1,16 @@
 <!doctype html>
 <html lang="hi">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#7c2d12">
-  <meta name="description" content="देवी-देवताओं के भजन, आरती और चालीसा।">
-  <title>भजन — भक्ति गीत</title>
-  <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#7c2d12">
+  <meta name="description" content="देवी-देवताओं के भजन, आरती और चालीसा।"><title>भजन — भक्ति गीत</title>
+  <link rel="manifest" href="./manifest-hi.webmanifest"><link rel="icon" href="./icon.svg" type="image/svg+xml">
   <style>
-    :root{font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;color:#321b12;background:#fff9ee}*{box-sizing:border-box}body{margin:0}.topbar{background:#fffdf8;border-bottom:1px solid #f0dfc9}.topbar-inner{max-width:1000px;margin:auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-weight:800;text-decoration:none;color:#7c2d12}.language,.back,.watch{display:inline-block;padding:9px 14px;border-radius:999px;background:#7c2d12;color:white;text-decoration:none;font-weight:700}.hero{text-align:center;padding:42px 18px;background:radial-gradient(ellipse at top,#ffedc8,#fff9ee 72%)}h1,h2{font-family:Georgia,"Noto Serif Devanagari",serif;color:#7c2d12}.hero h1{font-size:clamp(2rem,6vw,3.3rem);margin:0}.hero p{color:#765b4a}.content{max-width:1000px;margin:auto;padding:20px}.description,.collection-head,.song{background:#fffdf8;border:1px solid #f0dfc9;border-radius:15px;padding:18px;margin-bottom:16px}.description{line-height:1.9}.mantra{text-align:center;color:#a33b16;font-weight:700}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.deity{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid #f0dfc9;border-radius:13px;background:#fffdf8;color:#321b12;text-decoration:none;font-weight:700}.deity img{width:74px;height:54px;object-fit:cover;border-radius:8px}.collection[hidden],#categories[hidden]{display:none}.songs{display:grid;gap:10px}.song{display:flex;align-items:center;justify-content:space-between;gap:12px}.song h3{margin:0 0 5px;font-size:1rem}.song p,.muted{margin:0;color:#765b4a;font-size:.9rem}.empty{display:none;color:#765b4a}.search{width:100%;margin:16px 0;padding:13px;border:1px solid #f0dfc9;border-radius:12px;font:inherit}footer{text-align:center;padding:22px;color:#765b4a;border-top:1px solid #f0dfc9}@media(max-width:520px){.song{align-items:flex-start}.watch{white-space:nowrap}.content{padding:14px}}
+    :root{font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;color:#321b12;background:#fff9ee;--line:#f0dfc9;--paper:#fffdf8;--deep:#7c2d12;--saffron:#a33b16;--muted:#765b4a}*{box-sizing:border-box}body{margin:0}.bar{position:sticky;top:0;background:#fffdf8ed;border-bottom:1px solid var(--line);z-index:2}.bar-inner,main{max-width:1000px;margin:auto;padding:16px 22px}.bar-inner{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:800;text-decoration:none;color:var(--deep)}.actions{display:flex;align-items:center;gap:9px}.pill{border:0;border-radius:999px;padding:10px 15px;background:var(--deep);color:#fff;text-decoration:none;font:inherit;font-weight:700;cursor:pointer}.hero{text-align:center;padding:42px 18px;background:radial-gradient(ellipse at top,#ffedc8,#fff9ee 72%)}h1,h2{font-family:Georgia,"Noto Serif Devanagari",serif;color:var(--deep)}.hero h1{font-size:clamp(2rem,6vw,3.5rem);margin:0}.hero p,.muted{color:var(--muted)}.description,.song,.collection-head{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:18px;margin:12px 0}.description{line-height:1.9}.mantra{text-align:center;color:var(--saffron);font-weight:700}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.deity{overflow:hidden;border:1px solid var(--line);border-radius:14px;background:var(--paper);text-decoration:none;color:#321b12;font-weight:700}.deity img{display:block;width:100%;aspect-ratio:8/5;object-fit:cover}.deity span{display:block;padding:12px}.search{width:100%;margin:12px 0;padding:13px;border:1px solid var(--line);border-radius:12px;font:inherit}.collection[hidden],#categories[hidden]{display:none}.songs{display:grid;gap:10px}.song{display:flex;align-items:center;justify-content:space-between;gap:12px}.song h3{margin:0 0 5px;font-size:1rem}.song p{margin:0;color:var(--muted);font-size:.9rem}.watch{white-space:nowrap}footer{text-align:center;padding:22px;color:var(--muted);border-top:1px solid var(--line)}@media(max-width:520px){.bar-inner,main{padding:14px}.song{align-items:flex-start}}
   </style>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="./hindi.html">ॐ भजन</a><a class="language" href="./" lang="en" hreflang="en">English</a></div></header>
-  <main>
-    <section class="hero"><h1>भजन — भक्ति का पावन संगम</h1><p>अपने आराध्य देव को चुनें और भजन, आरती तथा चालीसा सुनें।</p></section>
-    <section class="content" id="categories">
-      <article class="description"><h2>🕉️ भजन — आपकी भक्ति का दैनिक आश्रय</h2><p class="mantra">॥ श्री गणेशाय नमः ॥ &nbsp; ॐ नमः शिवाय &nbsp; ॥ जय माता दी ॥</p>
-        <p>रोज़मर्रा की भागदौड़ में मन को कभी-कभी शांति के एक पल की ज़रूरत होती है—हाथ जोड़कर, आँखें बंद करके, परमात्मा का स्मरण करने का पल। भजन ऐसे ही पावन क्षणों के लिए बनाया गया है।</p>
-        <p>यहाँ आठ आराध्य स्वरूप अपने मंत्र और मधुर भजनों के साथ आपका स्वागत करते हैं: शक्ति और साहस के लिए <strong>श्री हनुमान</strong>, वीरता के लिए <strong>माँ दुर्गा</strong>, शांति के लिए <strong>भगवान शिव</strong>, शुभारंभ के लिए <strong>श्री गणेश</strong>, समृद्धि के लिए <strong>माँ लक्ष्मी</strong>, ज्ञान के लिए <strong>माँ सरस्वती</strong>, कृपा के लिए <strong>भगवान विष्णु</strong> और अटूट श्रद्धा के लिए <strong>बाबा रामदेव जी</strong>।</p>
-        <p>किसी भी देवता को चुनें और भक्ति में लीन हो जाएँ—सुबह को मंगलमय बनाने वाली आरतियाँ, मन को स्थिर करने वाली चालीसाएँ और मधुर भजन। आपके पास पाँच मिनट हों या पचास, आपका प्रिय भजन बस एक स्पर्श दूर है।</p>
-        <p class="mantra">🙏 हर स्वर आपको शांति के निकट लाए और हर मंत्र आपके घर को मंगलमय बनाए। ॥ ॐ शान्तिः शान्तिः शान्तिः ॥</p>
-        <p><strong>✨ कमल सिंह चंडालिया द्वारा श्रद्धा से निर्मित ✨</strong></p>
-      </article>
-      <h2>अपने आराध्य देव को चुनें</h2>
-      <input class="search" id="search" type="search" placeholder="देवता का नाम खोजें…" aria-label="देवता का नाम खोजें">
-      <div class="grid" id="deity-grid">
-        <a class="deity" href="#hanuman" data-name="हनुमान"><img src="./images/hanuman.svg" alt="हनुमान"><span>श्री हनुमान</span></a>
-        <a class="deity" href="#durga" data-name="दुर्गा"><img src="./images/durga.svg" alt="दुर्गा"><span>माँ दुर्गा</span></a>
-        <a class="deity" href="#shiva" data-name="शिव"><img src="./images/shiva.svg" alt="शिव"><span>भगवान शिव</span></a>
-        <a class="deity" href="#ganesha" data-name="गणेश"><img src="./images/ganesha.svg" alt="गणेश"><span>श्री गणेश</span></a>
-        <a class="deity" href="#lakshmi" data-name="लक्ष्मी"><img src="./images/lakshmi.svg" alt="लक्ष्मी"><span>माँ लक्ष्मी</span></a>
-        <a class="deity" href="#saraswati" data-name="सरस्वती"><img src="./images/saraswati.svg" alt="सरस्वती"><span>माँ सरस्वती</span></a>
-        <a class="deity" href="#vishnu" data-name="विष्णु"><img src="./images/vishnu.svg" alt="विष्णु"><span>भगवान विष्णु</span></a>
-        <a class="deity" href="#ramdev-ji-runchiye-wale" data-name="रामदेव"><img src="./images/ramdev-ji.svg" alt="बाबा रामदेव जी"><span>बाबा रामदेव जी</span></a>
-      </div>
-      <p class="empty" id="empty">कोई देवता नहीं मिला। कृपया दूसरा नाम खोजें।</p>
-    </section>
-    <section class="content collection" id="collection" hidden aria-live="polite">
-      <a class="back" id="back" href="#">← सभी देवता</a>
-      <div class="collection-head"><h2 id="collection-title"></h2><p id="song-count" class="muted"></p></div>
-      <div class="songs" id="songs-list"></div>
-      <p class="muted">भजन सुनने के लिए “सुनें” चुनें। गीत YouTube पर खुलेंगे।</p>
-    </section>
-  </main>
-  <footer>श्रद्धा और भक्ति के साथ ॐ</footer>
-  <script src="./songs.js"></script>
-  <script>
-    const labels={"hanuman":"श्री हनुमान","durga":"माँ दुर्गा","shiva":"भगवान शिव","ganesha":"श्री गणेश","lakshmi":"माँ लक्ष्मी","saraswati":"माँ सरस्वती","vishnu":"भगवान विष्णु","ramdev-ji-runchiye-wale":"बाबा रामदेव जी (रूणिचे वाले)"};
-    const links=[...document.querySelectorAll('.deity')],category=document.querySelector('#categories'),collection=document.querySelector('#collection'),list=document.querySelector('#songs-list');
-    function openDeity(slug){const deity=links.find(item=>item.hash==='#'+slug);const songs=window.BHAJAN_SONGS[slug];if(!deity||!songs){category.hidden=false;collection.hidden=true;return;}document.querySelector('#collection-title').textContent=labels[slug];document.querySelector('#song-count').textContent=songs.length+' भजन, आरतियाँ और स्तुतियाँ';list.replaceChildren(...songs.map(([title,artist,url],i)=>{const row=document.createElement('article');row.className='song';const info=document.createElement('div');const h=document.createElement('h3');h.textContent=(i+1)+'. '+title;const by=document.createElement('p');by.textContent='गायक / चैनल: '+artist;info.append(h,by);const a=document.createElement('a');a.className='watch';a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent='सुनें ↗';a.setAttribute('aria-label','YouTube पर सुनें: '+title);row.append(info,a);return row;}));category.hidden=true;collection.hidden=false;window.scrollTo(0,0);}
-    function route(){const slug=decodeURIComponent(location.hash.slice(1));if(slug)openDeity(slug);else{category.hidden=false;collection.hidden=true;}}links.forEach(link=>link.addEventListener('click',event=>{event.preventDefault();if(location.hash===link.hash)openDeity(link.hash.slice(1));else location.hash=link.hash;}));document.querySelector('#back').addEventListener('click',event=>{event.preventDefault();history.pushState(null,'',location.pathname+location.search);route();window.scrollTo(0,0);});window.addEventListener('hashchange',route);window.addEventListener('popstate',route);document.querySelector('#search').addEventListener('input',event=>{const q=event.target.value.trim();let shown=0;links.forEach(link=>{const match=link.dataset.name.includes(q);link.hidden=!match;if(match)shown++;});document.querySelector('#empty').style.display=shown?'none':'block';});route();
-  </script>
-</body>
-</html>
+  <header class="bar"><div class="bar-inner"><a class="brand" href="./hindi.html">ॐ भजन</a><div class="actions"><a class="pill" href="./" lang="en" hreflang="en">English</a><button class="pill" id="install-button" type="button">ऐप इंस्टॉल करें</button></div></div></header>
+  <section class="hero"><h1>भजन — भक्ति का पावन संगम</h1><p>अपने आराध्य देव को चुनें और भजन, आरती तथा चालीसा सुनें।</p></section>
+  <main><section id="categories"><article class="description"><h2>🕉️ भजन — आपकी भक्ति का दैनिक आश्रय</h2><p class="mantra">॥ श्री गणेशाय नमः ॥ &nbsp; ॐ नमः शिवाय &nbsp; ॥ जय माता दी ॥</p><p>रोज़मर्रा की भागदौड़ में मन को कभी-कभी शांति के एक पल की ज़रूरत होती है—हाथ जोड़कर, आँखें बंद करके, परमात्मा का स्मरण करने का पल। भजन ऐसे ही पावन क्षणों के लिए बनाया गया है।</p><p>यहाँ आठ आराध्य स्वरूप अपने मंत्र और मधुर भजनों के साथ आपका स्वागत करते हैं: शक्ति और साहस के लिए श्री हनुमान, वीरता के लिए माँ दुर्गा, शांति के लिए भगवान शिव, शुभारंभ के लिए श्री गणेश, समृद्धि के लिए माँ लक्ष्मी, ज्ञान के लिए माँ सरस्वती, कृपा के लिए भगवान विष्णु और अटूट श्रद्धा के लिए बाबा रामदेव जी।</p><p>किसी भी देवता को चुनें और भक्ति में लीन हो जाएँ—सुबह को मंगलमय बनाने वाली आरतियाँ, मन को स्थिर करने वाली चालीसाएँ और मधुर भजन। आपका प्रिय भजन बस एक स्पर्श दूर है।</p><p class="mantra">🙏 हर स्वर आपको शांति के निकट लाए। ॥ ॐ शान्तिः शान्तिः शान्तिः ॥</p><p><strong>✨ कमल सिंह चंडालिया द्वारा श्रद्धा से निर्मित ✨</strong></p></article><h2>अपने आराध्य देव को चुनें</h2><input class="search" id="search" type="search" placeholder="देवता का नाम खोजें…" aria-label="देवता का नाम खोजें"><div class="grid" id="deity-grid"></div><p id="empty" hidden>कोई देवता नहीं मिला। कृपया दूसरा नाम खोजें।</p></section><section class="collection" id="collection" hidden aria-live="polite"><a class="pill" id="back" href="#">← सभी देवता</a><div class="collection-head"><h2 id="collection-title"></h2><p class="muted" id="song-count"></p></div><div class="songs" id="songs-list"></div><p class="muted">भजन सुनने के लिए “सुनें” चुनें। गीत YouTube पर खुलेंगे।</p></section></main>
+  <footer>श्रद्धा और भक्ति के साथ ॐ</footer><script src="./songs.js"></script><script src="./app.js"></script>
+</body></html>

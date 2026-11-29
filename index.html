@@ -1,32 +1,16 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#7c2d12">
-  <meta name="description" content="Browse devotional bhajans for Gods and Goddesses.">
-  <title>Bhajan — Devotional songs</title>
-  <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#7c2d12">
+  <meta name="description" content="Browse devotional aartis, chalisas, and bhajans by deity."><title>Bhajan — Devotional songs</title>
+  <link rel="manifest" href="./manifest-en.webmanifest"><link rel="icon" href="./icon.svg" type="image/svg+xml">
   <style>
-    :root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#321b12;background:#fff9ee}*{box-sizing:border-box}body{margin:0}header,main{max-width:1000px;margin:auto;padding:22px}header{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid #f0dfc9}h1{font-family:Georgia,serif;color:#7c2d12}.language{display:inline-block;padding:10px 16px;border-radius:999px;background:#7c2d12;color:#fff;text-decoration:none;font-weight:700}nav ul{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none}nav a{display:block;padding:10px 14px;border:1px solid #f0dfc9;border-radius:12px;background:#fffdf8;color:#7c2d12;text-decoration:none}section{padding:10px 0;border-bottom:1px solid #f0dfc9}footer{text-align:center;padding:24px;color:#765b4a}
+    :root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#321b12;background:#fff9ee;--line:#f0dfc9;--paper:#fffdf8;--deep:#7c2d12;--saffron:#a33b16;--muted:#765b4a}*{box-sizing:border-box}body{margin:0}.bar{position:sticky;top:0;background:#fffdf8ed;border-bottom:1px solid var(--line);z-index:2}.bar-inner,main{max-width:1000px;margin:auto;padding:16px 22px}.bar-inner{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:800;text-decoration:none;color:var(--deep)}.actions{display:flex;align-items:center;gap:9px}.pill{border:0;border-radius:999px;padding:10px 15px;background:var(--deep);color:#fff;text-decoration:none;font:inherit;font-weight:700;cursor:pointer}.hero{text-align:center;padding:42px 18px;background:radial-gradient(ellipse at top,#ffedc8,#fff9ee 72%)}h1,h2{font-family:Georgia,serif;color:var(--deep)}.hero h1{font-size:clamp(2rem,6vw,3.5rem);margin:0}.hero p,.muted{color:var(--muted)}.description,.song,.collection-head{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:18px;margin:12px 0}.description{line-height:1.75}.mantra{text-align:center;color:var(--saffron);font-weight:700}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.deity{overflow:hidden;border:1px solid var(--line);border-radius:14px;background:var(--paper);text-decoration:none;font-weight:700}.deity img{display:block;width:100%;aspect-ratio:8/5;object-fit:cover}.deity span{display:block;padding:12px}.search{width:100%;margin:12px 0;padding:13px;border:1px solid var(--line);border-radius:12px;font:inherit}.collection[hidden],#categories[hidden]{display:none}.songs{display:grid;gap:10px}.song{display:flex;align-items:center;justify-content:space-between;gap:12px}.song h3{margin:0 0 5px;font-size:1rem}.song p{margin:0;color:var(--muted);font-size:.9rem}.watch{white-space:nowrap}footer{text-align:center;padding:22px;color:var(--muted);border-top:1px solid var(--line)}@media(max-width:520px){.bar-inner,main{padding:14px}.song{align-items:flex-start}}
   </style>
 </head>
 <body>
-  <header><div><h1>Bhajans for Gods and Goddesses</h1><p>Choose a deity to explore devotional songs.</p></div><a class="language" href="./hindi.html" lang="hi" hreflang="hi" aria-label="हिंदी संस्करण">हिंदी</a></header>
-  <main>
-    <nav aria-label="Bhajan categories"><ul>
-      <li><a href="#hanuman">Hanuman</a></li><li><a href="#durga">Durga</a></li><li><a href="#shiva">Shiva</a></li><li><a href="#ganesha">Ganesha</a></li><li><a href="#lakshmi">Lakshmi</a></li><li><a href="#saraswati">Saraswati</a></li><li><a href="#vishnu">Vishnu</a></li><li><a href="#ramdev-ji-runchiye-wale">Ramdev Ji</a></li>
-    </ul></nav>
-    <section id="hanuman"><h2>Hanuman</h2><p>Devotional bhajans and prayers for Shri Hanuman.</p></section>
-    <section id="durga"><h2>Durga</h2><p>Devotional bhajans and prayers for Maa Durga.</p></section>
-    <section id="shiva"><h2>Shiva</h2><p>Devotional bhajans and prayers for Lord Shiva.</p></section>
-    <section id="ganesha"><h2>Ganesha</h2><p>Devotional bhajans and prayers for Shri Ganesha.</p></section>
-    <section id="lakshmi"><h2>Lakshmi</h2><p>Devotional bhajans and prayers for Maa Lakshmi.</p></section>
-    <section id="saraswati"><h2>Saraswati</h2><p>Devotional bhajans and prayers for Maa Saraswati.</p></section>
-    <section id="vishnu"><h2>Vishnu</h2><p>Devotional bhajans and prayers for Lord Vishnu.</p></section>
-    <section id="ramdev-ji-runchiye-wale"><h2>Ramdev Ji Runchiye Wale</h2><p>Devotional Rajasthani bhajans for Baba Ramdev Ji.</p></section>
-  </main>
-  <footer>Made with devotion ॐ</footer>
-</body>
-</html>
+  <header class="bar"><div class="bar-inner"><a class="brand" href="./">ॐ Bhajan</a><div class="actions"><a class="pill" href="./hindi.html" lang="hi" hreflang="hi">हिंदी</a><button class="pill" id="install-button" type="button">Install app</button></div></div></header>
+  <section class="hero"><h1>Bhajans for Gods and Goddesses</h1><p>Choose a deity to explore devotional songs.</p></section>
+  <main><section id="categories"><article class="description"><h2>🕉️ Your Daily Sanctuary of Devotion</h2><p class="mantra">॥ श्री गणेशाय नमः ॥ &nbsp; ॐ नमः शिवाय &nbsp; ॥ जय माता दी ॥</p><p>Find a moment of stillness and remember the Divine. Explore devotional aartis, chalisas, and bhajans for eight beloved forms of the Divine.</p><p>Choose any deity and let devotion flow. Your bhajan is always one tap away.</p><p class="mantra">🙏 May every note bring you peace. ॥ ॐ शान्तिः शान्तिः शान्तिः ॥</p><p><strong>Created with devotion by Kamal Singh Chandalia</strong></p></article><h2>Browse bhajans</h2><input class="search" id="search" type="search" placeholder="Search deities…" aria-label="Search deities"><div class="grid" id="deity-grid"></div><p id="empty" hidden>No deity found. Try another name.</p></section><section class="collection" id="collection" hidden aria-live="polite"><a class="pill" id="back" href="#">← All deities</a><div class="collection-head"><h2 id="collection-title"></h2><p class="muted" id="song-count"></p></div><div class="songs" id="songs-list"></div><p class="muted">Songs open on YouTube.</p></section></main>
+  <footer>Made with devotion ॐ</footer><script src="./songs.js"></script><script src="./app.js"></script>
+</body></html>

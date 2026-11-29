@@ -3,10 +3,11 @@
   const labels = hindi
     ? {hanuman:'श्री हनुमान',durga:'माँ दुर्गा',shiva:'भगवान शिव',ganesha:'श्री गणेश',lakshmi:'माँ लक्ष्मी',saraswati:'माँ सरस्वती',vishnu:'भगवान विष्णु','ramdev-ji-runchiye-wale':'बाबा रामदेव जी (रूणिचे वाले)'}
     : {hanuman:'Hanuman',durga:'Durga',shiva:'Shiva',ganesha:'Ganesha',lakshmi:'Lakshmi',saraswati:'Saraswati',vishnu:'Vishnu','ramdev-ji-runchiye-wale':'Ramdev Ji Runchiye Wale'};
+  const imageFiles = {hanuman:'hanuman.png',durga:'durga.png',shiva:'shiva.png',ganesha:'ganesha.png',lakshmi:'lakshmi.png',saraswati:'saraswati.png',vishnu:'vishnu.png','ramdev-ji-runchiye-wale':'baba-ramdevji.png'};
   const grid=document.querySelector('#deity-grid'), categories=document.querySelector('#categories'), collection=document.querySelector('#collection'), list=document.querySelector('#songs-list'), search=document.querySelector('#search');
   for(const [slug,label] of Object.entries(labels)) {
     const card=document.createElement('a');card.className='deity';card.href='#'+slug;card.dataset.name=label.toLocaleLowerCase();
-    const image=document.createElement('img');image.src='./images/'+(slug==='ramdev-ji-runchiye-wale'?'ramdev-ji':slug)+'.svg';image.alt=label;
+    const image=document.createElement('img');image.src='./'+imageFiles[slug];image.alt=label;image.loading='lazy';
     const text=document.createElement('span');text.textContent=label;card.append(image,text);grid.append(card);
   }
   function show(slug){

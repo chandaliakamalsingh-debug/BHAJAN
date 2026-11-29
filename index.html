@@ -4,114 +4,81 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#7c2d12">
-  <meta name="description" content="A home for bhajans dedicated to Gods and Goddesses.">
+  <meta name="description" content="Browse devotional aartis, chalisas, and bhajans by deity.">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Bhajan">
   <title>Bhajan — Devotional songs</title>
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="./icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="./icon.svg">
   <style>
-    :root { color-scheme: light; --ink:#321b12; --muted:#765b4a; --saffron:#a33b16; --saffron-dark:#7c2d12; --cream:#fff9ee; --paper:#fffdf8; --line:#f0dfc9; --gold:#d99a32; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
-    * { box-sizing:border-box; }
-    body { margin:0; min-width:320px; color:var(--ink); background:var(--cream); }
-    a { color:inherit; }
-    .topbar { position:sticky; top:0; z-index:2; background:rgba(255,253,248,.94); border-bottom:1px solid var(--line); backdrop-filter:blur(12px); }
-    .topbar-inner { max-width:1100px; min-height:66px; margin:auto; padding:10px 22px; display:flex; align-items:center; justify-content:space-between; gap:16px; }
-    .brand { display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:800; letter-spacing:.02em; }
-    .brand-mark { width:38px; height:38px; display:grid; place-items:center; border-radius:50%; color:white; background:var(--saffron); font-size:21px; }
-    .install { display:none; border:0; border-radius:999px; padding:10px 16px; color:white; background:var(--saffron-dark); font:inherit; font-weight:700; cursor:pointer; }
-    .install:hover { background:var(--saffron); }
-    .hero { padding:60px 22px 48px; text-align:center; background:radial-gradient(ellipse at top,#ffedc8 0,var(--cream) 68%); }
-    .eyebrow { margin:0 0 12px; color:var(--saffron); font-size:.78rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
-    h1 { margin:0; font-family:Georgia,"Times New Roman",serif; font-size:clamp(2.2rem,6vw,4rem); line-height:1.08; }
-    .hero-copy { max-width:600px; margin:16px auto 0; color:var(--muted); font-size:1.05rem; line-height:1.65; }
-    .content { width:min(100% - 36px,1000px); margin:0 auto; padding:30px 0 64px; }
-    .section-heading { display:flex; align-items:end; justify-content:space-between; gap:16px; margin-bottom:18px; }
-    h2 { margin:0; font-family:Georgia,"Times New Roman",serif; font-size:1.7rem; }
-    .count { color:var(--muted); font-size:.9rem; }
-    .search-wrap { position:relative; margin-bottom:22px; }
-    .search-wrap span { position:absolute; top:50%; left:15px; transform:translateY(-50%); color:var(--muted); }
-    #search { width:100%; padding:14px 16px 14px 44px; border:1px solid var(--line); border-radius:14px; color:var(--ink); background:var(--paper); font:inherit; outline:none; }
-    #search:focus { border-color:var(--gold); box-shadow:0 0 0 3px #d99a322b; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; }
-    .card { overflow:hidden; min-height:235px; border:1px solid var(--line); border-radius:16px; background:var(--paper); text-decoration:none; box-shadow:0 4px 16px #56361a08; transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease; }
-    .card:hover,.card:focus-visible { transform:translateY(-3px); border-color:#e8c48e; box-shadow:0 10px 24px #56361a12; }
-    .card-image { display:block; width:100%; aspect-ratio:8/5; object-fit:cover; background:#fff0d6; }
-    .card-info { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:14px 16px 16px; }
-    .card h3 { margin:0; font-size:1.04rem; }
-    .arrow { flex:none; color:var(--saffron); font-size:1.2rem; }
-    .empty { display:none; padding:24px; border:1px dashed var(--line); border-radius:14px; color:var(--muted); text-align:center; }
-    footer { padding:24px; border-top:1px solid var(--line); color:var(--muted); text-align:center; font-size:.9rem; }
-    footer p { margin:4px; }
-    @media (max-width:520px) { .topbar-inner{padding-inline:16px}.hero{padding:44px 20px 34px}.content{width:min(100% - 28px,1000px)}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{min-height:0}.card-info{padding:11px}.card h3{font-size:.92rem} }
-    @media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; transition-duration:.01ms!important; } }
+    :root{color-scheme:light;--ink:#321b12;--muted:#765b4a;--saffron:#a33b16;--deep:#7c2d12;--cream:#fff9ee;--paper:#fffdf8;--line:#f0dfc9;--gold:#d99a32;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}*{box-sizing:border-box}body{margin:0;min-width:320px;color:var(--ink);background:var(--cream)}a{color:inherit}.topbar{position:sticky;top:0;z-index:2;background:#fffdf8ed;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}.topbar-inner{max-width:1100px;min-height:66px;margin:auto;padding:10px 22px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800}.brand-mark{width:38px;height:38px;display:grid;place-items:center;border-radius:50%;color:#fff;background:var(--saffron);font-size:21px}.install{display:none;border:0;border-radius:999px;padding:10px 16px;color:#fff;background:var(--deep);font:inherit;font-weight:700;cursor:pointer}.hero{padding:52px 22px 40px;text-align:center;background:radial-gradient(ellipse at top,#ffedc8 0,var(--cream) 68%)}.eyebrow{margin:0 0 12px;color:var(--saffron);font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}h1{margin:0;font:clamp(2.2rem,6vw,4rem)/1.08 Georgia,serif}.hero-copy{max-width:640px;margin:16px auto 0;color:var(--muted);line-height:1.65}.content{width:min(100% - 36px,1000px);margin:auto;padding:30px 0 64px}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:18px}h2{margin:0;font:1.7rem Georgia,serif}.count,.subtle{color:var(--muted);font-size:.9rem}.search-wrap{position:relative;display:block;margin-bottom:22px}.search-wrap span{position:absolute;top:50%;left:15px;transform:translateY(-50%);color:var(--muted)}#search{width:100%;padding:14px 16px 14px 44px;border:1px solid var(--line);border-radius:14px;background:var(--paper);font:inherit;outline:none}#search:focus{border-color:var(--gold);box-shadow:0 0 0 3px #d99a322b}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.card{overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--paper);text-decoration:none;box-shadow:0 4px 16px #56361a08;transition:transform .18s ease,box-shadow .18s ease}.card:hover,.card:focus-visible{transform:translateY(-3px);box-shadow:0 10px 24px #56361a12}.card-image{display:block;width:100%;aspect-ratio:8/5;object-fit:cover;background:#fff0d6}.card-info{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:14px 16px}.card h3{margin:0;font-size:1.02rem}.arrow{color:var(--saffron);font-size:1.2rem}.empty{display:none;padding:24px;border:1px dashed var(--line);border-radius:14px;color:var(--muted);text-align:center}.collection[hidden],#categories[hidden]{display:none}.collection{padding-top:30px}.back{display:inline-flex;align-items:center;gap:7px;margin:0 0 18px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--deep);font:inherit;font-weight:700;text-decoration:none}.collection-header{display:flex;align-items:center;gap:18px;margin-bottom:22px;padding:16px;border:1px solid var(--line);border-radius:18px;background:var(--paper)}.collection-image{width:120px;height:80px;object-fit:cover;border-radius:12px}.collection-header p{margin:5px 0 0;color:var(--muted)}.song-list{display:grid;gap:12px}.song{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}.song h3{margin:0 0 4px;font-size:1rem}.song p{margin:0;color:var(--muted);font-size:.9rem}.watch{flex:none;padding:9px 14px;border-radius:999px;background:var(--saffron);color:white;font-weight:700;text-decoration:none}.watch:hover{background:var(--deep)}footer{padding:24px;border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:.9rem}footer p{margin:4px}@media(max-width:520px){.topbar-inner{padding-inline:16px}.hero{padding:42px 20px 32px}.content{width:min(100% - 28px,1000px)}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card-info{padding:11px}.card h3{font-size:.91rem}.collection-header{align-items:flex-start}.collection-image{width:90px;height:68px}.song{align-items:flex-start;padding:13px}.watch{padding:8px 11px;font-size:.88rem}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition-duration:.01ms!important}}
   </style>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="./" aria-label="Bhajan home"><span class="brand-mark" aria-hidden="true">ॐ</span><span>Bhajan</span></a><button class="install" id="install-button" type="button">Install app</button></div></header>
+  <header class="topbar"><div class="topbar-inner"><a class="brand" href="./" id="home-link" aria-label="Bhajan home"><span class="brand-mark" aria-hidden="true">ॐ</span><span>Bhajan</span></a><button class="install" id="install-button" type="button">Install app</button></div></header>
   <main>
-    <section class="hero" aria-labelledby="page-title"><p class="eyebrow">A place for devotion</p><h1 id="page-title">Bhajans for Gods<br>and Goddesses</h1><p class="hero-copy">Find a devotional collection by the deity you wish to honor. Add this app to your home screen and return to it offline.</p></section>
-    <section class="content" aria-labelledby="categories-title">
+    <section class="hero" aria-labelledby="page-title"><p class="eyebrow">A place for devotion</p><h1 id="page-title">Bhajans for Gods<br>and Goddesses</h1><p class="hero-copy">Choose a deity to explore a collection of devotional aartis, chalisas, and bhajans. Songs open on YouTube.</p></section>
+    <section class="content" id="categories" aria-labelledby="categories-title">
       <div class="section-heading"><h2 id="categories-title">Browse bhajans</h2><span class="count" id="category-count">8 collections</span></div>
       <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search deities…" autocomplete="off" aria-label="Search deities"></label>
       <div class="grid" id="category-grid">
-        <a class="card" href="#hanuman" data-name="Hanuman"><img class="card-image" src="./images/hanuman.svg" alt="Illustration of Hanuman with a golden mace" width="640" height="400" loading="lazy"><div class="card-info"><h3>Hanuman</h3><span class="arrow" aria-hidden="true">↗</span></div></a>
-        <a class="card" href="#durga" data-name="Durga"><img class="card-image" src="./images/durga.svg" alt="Illustration of Goddess Durga with a radiant halo" width="640" height="400" loading="lazy"><div class="card-info"><h3>Durga</h3><span class="arrow" aria-hidden="true">↗</span></div></a>
-        <a class="card" href="#shiva" data-name="Shiva"><img class="card-image" src="./images/shiva.svg" alt="Illustration of Shiva with a crescent moon and trident" width="640" height="400" loading="lazy"><div class="card-info"><h3>Shiva</h3><span class="arrow" aria-hidden="true">↗</span></div></a>
-        <a class="card" href="#ganesha" data-name="Ganesha"><img class="card-image" src="./images/ganesha.svg" alt="Illustration of Ganesha with an elephant face and crown" width="640" height="400" loading="lazy"><div class="card-info"><h3>Ganesha</h3><span class="arrow" aria-hidden="true">↗</span></div></a>
-        <a class="card" href="#lakshmi" data-name="Lakshmi"><img class="card-image" src="./images/lakshmi.svg" alt="Illustration of Lakshmi seated on a lotus" width="640" height="400" loading="lazy"><div class="card-info"><h3>Lakshmi</h3><span class="arrow" aria-hidden="true">↗</span></div></a>
-        <a class="card" href="#saraswati" data-name="Saraswati"><img class="card-image" src="./images/saraswati.svg" alt="Illustration of Saraswati with a veena" width="640" height="400" loading="lazy"><div class="card-info"><h3>Saraswati</h3><span class="arrow" aria-hidden="true">↗</span></div></a>
-        <a class="card" href="#vishnu" data-name="Vishnu"><img class="card-image" src="./images/vishnu.svg" alt="Illustration of Vishnu with a conch and discus" width="640" height="400" loading="lazy"><div class="card-info"><h3>Vishnu</h3><span class="arrow" aria-hidden="true">↗</span></div></a>
-        <a class="card" href="#ramdev-ji-runchiye-wale" data-name="Ramdev Ji Runchiye Wale"><img class="card-image" src="./images/ramdev-ji.svg" alt="Illustration of Ramdev Ji with a devotional flag" width="640" height="400" loading="lazy"><div class="card-info"><h3>Ramdev Ji Runchiye Wale</h3><span class="arrow" aria-hidden="true">↗</span></div></a>
+        <a class="card" href="#hanuman" data-name="Hanuman" data-title="Hanuman" data-image="hanuman"><img class="card-image" src="./images/hanuman.svg" alt="Illustration of Hanuman" width="640" height="400" loading="lazy"><div class="card-info"><h3>Hanuman</h3><span class="arrow" aria-hidden="true">↗</span></div></a>
+        <a class="card" href="#durga" data-name="Durga" data-title="Durga" data-image="durga"><img class="card-image" src="./images/durga.svg" alt="Illustration of Goddess Durga" width="640" height="400" loading="lazy"><div class="card-info"><h3>Durga</h3><span class="arrow" aria-hidden="true">↗</span></div></a>
+        <a class="card" href="#shiva" data-name="Shiva" data-title="Shiva" data-image="shiva"><img class="card-image" src="./images/shiva.svg" alt="Illustration of Shiva" width="640" height="400" loading="lazy"><div class="card-info"><h3>Shiva</h3><span class="arrow" aria-hidden="true">↗</span></div></a>
+        <a class="card" href="#ganesha" data-name="Ganesha" data-title="Ganesha" data-image="ganesha"><img class="card-image" src="./images/ganesha.svg" alt="Illustration of Ganesha" width="640" height="400" loading="lazy"><div class="card-info"><h3>Ganesha</h3><span class="arrow" aria-hidden="true">↗</span></div></a>
+        <a class="card" href="#lakshmi" data-name="Lakshmi" data-title="Lakshmi" data-image="lakshmi"><img class="card-image" src="./images/lakshmi.svg" alt="Illustration of Lakshmi" width="640" height="400" loading="lazy"><div class="card-info"><h3>Lakshmi</h3><span class="arrow" aria-hidden="true">↗</span></div></a>
+        <a class="card" href="#saraswati" data-name="Saraswati" data-title="Saraswati" data-image="saraswati"><img class="card-image" src="./images/saraswati.svg" alt="Illustration of Saraswati" width="640" height="400" loading="lazy"><div class="card-info"><h3>Saraswati</h3><span class="arrow" aria-hidden="true">↗</span></div></a>
+        <a class="card" href="#vishnu" data-name="Vishnu" data-title="Vishnu" data-image="vishnu"><img class="card-image" src="./images/vishnu.svg" alt="Illustration of Vishnu" width="640" height="400" loading="lazy"><div class="card-info"><h3>Vishnu</h3><span class="arrow" aria-hidden="true">↗</span></div></a>
+        <a class="card" href="#ramdev-ji-runchiye-wale" data-name="Ramdev Ji Runchiye Wale" data-title="Ramdev Ji (Runchiye Wale)" data-image="ramdev-ji"><img class="card-image" src="./images/ramdev-ji.svg" alt="Illustration of Ramdev Ji" width="640" height="400" loading="lazy"><div class="card-info"><h3>Ramdev Ji Runchiye Wale</h3><span class="arrow" aria-hidden="true">↗</span></div></a>
       </div>
       <p class="empty" id="no-results">No deity matches that search. Try another name.</p>
     </section>
+    <section class="content collection" id="collection" hidden aria-live="polite" aria-labelledby="collection-title">
+      <a class="back" id="back-button" href="#">← All deities</a>
+      <div class="collection-header"><img class="collection-image" id="collection-image" alt=""><div><h2 id="collection-title"></h2><p id="song-count"></p></div></div>
+      <div class="song-list" id="song-list"></div>
+      <p class="subtle" style="margin-top:16px">Song recordings are hosted by YouTube. Select “Watch” to listen there.</p>
+    </section>
   </main>
   <footer><p>Made with devotion ॐ</p><p>More bhajans will be added to each collection.</p></footer>
+  <script src="./songs.js"></script>
   <script>
-    const search = document.querySelector('#search');
-    const cards = [...document.querySelectorAll('.card')];
-    const emptyMessage = document.querySelector('#no-results');
-    const count = document.querySelector('#category-count');
-    search.addEventListener('input', () => {
-      const query = search.value.trim().toLocaleLowerCase();
-      let visible = 0;
-      cards.forEach(card => {
-        const matches = card.dataset.name.toLocaleLowerCase().includes(query);
-        card.hidden = !matches;
-        if (matches) visible++;
-      });
-      count.textContent = `${visible} ${visible === 1 ? 'collection' : 'collections'}`;
-      emptyMessage.style.display = visible ? 'none' : 'block';
-    });
-
-    let installPrompt;
-    const installButton = document.querySelector('#install-button');
-    const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.MSStream;
-    if (isIOS && !window.navigator.standalone) {
-      installButton.style.display = 'inline-block';
-      installButton.addEventListener('click', () => alert('To install Bhajan: tap the Share button in Safari, then choose “Add to Home Screen.”'));
+    const search=document.querySelector('#search');
+    const cards=[...document.querySelectorAll('.card')];
+    const categories=document.querySelector('#categories');
+    const collection=document.querySelector('#collection');
+    const songsList=document.querySelector('#song-list');
+    const count=document.querySelector('#category-count');
+    const empty=document.querySelector('#no-results');
+    function showCollection(slug){
+      const card=cards.find(item=>item.hash==='#'+slug);
+      if(!card||!window.BHAJAN_SONGS[slug]){collection.hidden=true;categories.hidden=false;return;}
+      document.querySelector('#collection-title').textContent=card.dataset.title;
+      const image=document.querySelector('#collection-image');image.src='./images/'+card.dataset.image+'.svg';image.alt=card.dataset.title+' illustration';
+      const songs=window.BHAJAN_SONGS[slug];document.querySelector('#song-count').textContent=songs.length+' songs, aartis and bhajans';
+      songsList.replaceChildren(...songs.map(([title,artist,url],index)=>{
+        const article=document.createElement('article');article.className='song';
+        const details=document.createElement('div');const heading=document.createElement('h3');heading.textContent=(index+1)+'. '+title;
+        const byline=document.createElement('p');byline.textContent=artist;details.append(heading,byline);
+        const link=document.createElement('a');link.className='watch';link.href=url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Watch ↗';link.setAttribute('aria-label','Watch '+title+' on YouTube');
+        article.append(details,link);return article;
+      }));
+      categories.hidden=true;collection.hidden=false;window.scrollTo({top:0,behavior:'smooth'});
     }
-    window.addEventListener('beforeinstallprompt', event => {
-      event.preventDefault();
-      installPrompt = event;
-      installButton.style.display = 'inline-block';
-    });
-    installButton.addEventListener('click', async () => {
-      if (!installPrompt) return;
-      installPrompt.prompt();
-      await installPrompt.userChoice;
-      installPrompt = null;
-      installButton.style.display = 'none';
-    });
-    window.addEventListener('appinstalled', () => { installButton.style.display = 'none'; });
-
-    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
-      window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js').catch(error => console.error('Offline support could not be enabled:', error)));
-    }
+    function route(){const slug=decodeURIComponent(location.hash.slice(1));if(slug)showCollection(slug);else{collection.hidden=true;categories.hidden=false;}}
+    cards.forEach(card=>card.addEventListener('click',event=>{event.preventDefault();if(location.hash===card.hash)showCollection(card.hash.slice(1));else location.hash=card.hash;}));
+    document.querySelector('#back-button').addEventListener('click',event=>{event.preventDefault();history.pushState(null,'',location.pathname+location.search);route();window.scrollTo({top:0,behavior:'smooth'});});
+    document.querySelector('#home-link').addEventListener('click',event=>{if(location.hash){event.preventDefault();history.pushState(null,'',location.pathname+location.search);route();window.scrollTo({top:0,behavior:'smooth'});}});
+    window.addEventListener('hashchange',route);window.addEventListener('popstate',route);
+    search.addEventListener('input',()=>{const query=search.value.trim().toLocaleLowerCase();let visible=0;cards.forEach(card=>{const matches=card.dataset.name.toLocaleLowerCase().includes(query);card.hidden=!matches;if(matches)visible++;});count.textContent=visible+' '+(visible===1?'collection':'collections');empty.style.display=visible?'none':'block';});
+    route();
+    let installPrompt;const installButton=document.querySelector('#install-button');const isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent)&&!window.MSStream;
+    if(isIOS&&!window.navigator.standalone){installButton.style.display='inline-block';installButton.addEventListener('click',()=>alert('To install Bhajan: tap the Share button in Safari, then choose “Add to Home Screen.”'));}
+    window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();installPrompt=event;installButton.style.display='inline-block';});
+    installButton.addEventListener('click',async()=>{if(!installPrompt)return;installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;installButton.style.display='none';});
+    window.addEventListener('appinstalled',()=>{installButton.style.display='none';});
+    if('serviceWorker'in navigator&&location.protocol.startsWith('http'))window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(error=>console.error('Offline support could not be enabled:',error)));
   </script>
 </body>
 </html>
